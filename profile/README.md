@@ -1,44 +1,49 @@
-# DADI MARKET
+<div align="center">
 
-¡Bienvenido a Dadi Market! Somos una organización comprometida con la excelencia en el desarrollo de scripts para FiveM, diseño de páginas web, creación de bots para Discord y servicios de mantenimiento de software. Nuestra misión es proporcionar soluciones innovadoras y de alta calidad para satisfacer las necesidades únicas de nuestros clientes.
+<img src="https://avatars.githubusercontent.com/u/146896447?v=4" alt="Dadi Market" width="120" />
 
-<br />
+# Dadi Market
 
-### **Links:**
+**FiveM scripts, websites and Discord bots, built with care for the servers that use them.**
 
-* Buy Here: [Click Here ](https://www.dadimarket.shop/)
-* Documentation: [Click Here ](https://docs.dadimarket.shop/)
+[![Website](https://img.shields.io/badge/Website-dadimarket.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dadimarket.com)
+[![Docs](https://img.shields.io/badge/Docs-docs.dadimarket.com-111111?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.dadimarket.com)
+[![Discord](https://img.shields.io/badge/Discord-Support-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mzRYAB6Z7X)
 
-## ¿Quiénes somos?
+</div>
 
-En Dadi Market, reunimos a un equipo talentoso de desarrolladores y diseñadores comprometidos con la creación de productos y servicios excepcionales. Con una profunda pasión por la tecnología y un enfoque en la satisfacción del cliente, nos esforzamos por destacar en el mercado con soluciones creativas y eficientes.
+---
 
-## ¿Qué ofrecemos?
+## About us
 
-### Scripts de FiveM
+Dadi Market is a development studio from Mexico. We build resources for FiveM roleplay servers and the tools around them: web stores, documentation sites and Discord bots. Every script we sell comes with documentation and direct support from the people who wrote it.
 
-Explora nuestra amplia gama de scripts para FiveM diseñados para mejorar y personalizar tu experiencia en el juego. Desde scripts de roles hasta funciones avanzadas, estamos aquí para llevar tu servidor de FiveM al siguiente nivel.
+## What we build
 
-### Desarrollo de Páginas Web
+| | |
+| --- | --- |
+| 🎮 **FiveM scripts** | Resources for QBCore, Qbox and ESX: HUDs, chat, notifications, jobs, vehicles and more. |
+| 🌐 **Websites** | Stores, landing pages and documentation sites for servers and communities. |
+| 🤖 **Discord bots** | Moderation, reviews, staff tools and integrations with your server. |
+| 🛠️ **Maintenance** | Updates, fixes and performance work on existing resources and systems. |
 
-Transforma tu presencia en línea con nuestro servicio de desarrollo de páginas web. Ya sea que necesites un sitio web corporativo, una tienda en línea o una plataforma personalizada, nuestro equipo está listo para crear una solución a medida que se adapte a tus necesidades.
+## Open source
 
-### Desarrollo de Bots de Discord
+| Project | Description |
+| --- | --- |
+| [**dadi-wardlock**](https://github.com/DadiMarket/dadi-wardlock) | Keeps players from losing their saved clothes when clothing numbers change. Supports illenium-appearance. GPL-3.0. |
+| [**dadi_flip**](https://github.com/DadiMarket/dadi_flip) | Flip overturned vehicles with ox_target. Framework agnostic. MIT. |
 
-Optimiza y personaliza tu servidor de Discord con nuestros bots personalizados. Desde funciones de moderación hasta integraciones específicas, nuestros bots están diseñados para mejorar la interacción y la administración en tu comunidad.
+Found a bug or have an idea? Open an issue in the project's repository. Pull requests are welcome.
 
-### Servicios de Mantenimiento de Software
+## Get started
 
-Ofrecemos servicios de mantenimiento de software para garantizar que tus aplicaciones y sistemas sigan funcionando sin problemas. Desde actualizaciones de seguridad hasta mejoras de rendimiento, nos encargamos de mantener tu software en óptimas condiciones.
+- 🛒 **Browse the store** at [dadimarket.com](https://dadimarket.com).
+- 📖 **Read the docs** at [docs.dadimarket.com](https://docs.dadimarket.com) for installation and configuration guides.
+- 💬 **Get support** on our [Discord server](https://discord.gg/mzRYAB6Z7X). Questions, custom work and bug reports all go there.
 
-## ¿Cómo empezar?
+<div align="center">
 
-Explora nuestro sitio web para conocer más sobre nuestros productos y servicios.
-Echa un vistazo a nuestro repositorio para encontrar los scripts de FiveM y otros proyectos disponibles.
-Contáctanos a través de nuestro [Discord oficial](https://discord.gg/dadimarket) para consultas y solicitudes personalizadas.
+<sub>Made in Mexico by the Dadi Market team.</sub>
 
-## Contribuciones
-
-¡Apreciamos las contribuciones de la comunidad! Si tienes ideas, sugerencias o encuentras problemas en nuestros proyectos, no dudes en abrir un problema o enviar una solicitud de extracción. Trabajemos juntos para hacer crecer y mejorar Dadi Market.
-
-Gracias por elegir Dadi Market. Estamos emocionados de ser parte de tu experiencia de desarrollo y juegos. ¡Disfruta explorando nuestras soluciones y servicios!
+</div>

@@ -4,7 +4,7 @@
 
 <h1 align="center">Dadi Market</h1>
 
-<p align="center">FiveM scripts, websites and Discord bots for roleplay servers</p>
+<p align="center">FiveM scripts for roleplay servers</p>
 
 <p align="center">
   <a href="https://dadimarket.com"><strong>Store</strong></a>
@@ -18,12 +18,7 @@
 
 ## What we do
 
-We are a development studio from Mexico. We build resources for FiveM roleplay servers and the tools around them.
-
-- **FiveM scripts** for QBCore, Qbox and ESX: HUDs, chat, notifications, jobs and vehicles
-- **Websites** for servers and communities: stores, landing pages and documentation
-- **Discord bots** for moderation, reviews and staff tools
-- **Maintenance** of existing resources: updates, fixes and performance work
+We are a development studio from Mexico. We build scripts for FiveM roleplay servers on QBCore, Qbox and ESX.
 
 ## Open source
 

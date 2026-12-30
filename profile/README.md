@@ -1,50 +1,42 @@
-<div align="center">
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/146896447?v=4" alt="Dadi Market logo" width="88" />
+</p>
 
-<img src="https://avatars.githubusercontent.com/u/146896447?v=4" alt="Dadi Market" width="120" />
+<h1 align="center">Dadi Market</h1>
 
-# Dadi Market
+<p align="center">FiveM scripts, websites and Discord bots for roleplay servers</p>
 
-**FiveM scripts, websites and Discord bots, built with care for the servers that use them.**
+<p align="center">
+  <a href="https://dadimarket.com"><strong>Store</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://docs.dadimarket.com"><strong>Documentation</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://discord.gg/mzRYAB6Z7X"><strong>Discord support</strong></a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-dadimarket.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dadimarket.com)
-[![Docs](https://img.shields.io/badge/Docs-docs.dadimarket.com-111111?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.dadimarket.com)
-[![Discord](https://img.shields.io/badge/Discord-Support-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mzRYAB6Z7X)
+<br />
 
-</div>
+## What we do
 
----
+We are a development studio from Mexico. We build resources for FiveM roleplay servers and the tools around them.
 
-## About us
-
-Dadi Market is a development studio from Mexico. We build resources for FiveM roleplay servers and the tools around them: web stores, documentation sites and Discord bots. Every script we sell comes with documentation and direct support from the people who wrote it.
-
-## What we build
-
-| | |
-| --- | --- |
-| 🎮 **FiveM scripts** | Resources for QBCore, Qbox and ESX: HUDs, chat, notifications, jobs, vehicles and more. |
-| 🌐 **Websites** | Stores, landing pages and documentation sites for servers and communities. |
-| 🤖 **Discord bots** | Moderation, reviews, staff tools and integrations with your server. |
-| 🛠️ **Maintenance** | Updates, fixes and performance work on existing resources and systems. |
+- **FiveM scripts** for QBCore, Qbox and ESX: HUDs, chat, notifications, jobs and vehicles
+- **Websites** for servers and communities: stores, landing pages and documentation
+- **Discord bots** for moderation, reviews and staff tools
+- **Maintenance** of existing resources: updates, fixes and performance work
 
 ## Open source
 
-| Project | Description |
-| --- | --- |
-| [**dadi-wardlock**](https://github.com/DadiMarket/dadi-wardlock) | Keeps players from losing their saved clothes when clothing numbers change. Supports illenium-appearance. GPL-3.0. |
-| [**dadi_flip**](https://github.com/DadiMarket/dadi_flip) | Flip overturned vehicles with ox_target. Framework agnostic. MIT. |
-| [**dadi-utils**](https://github.com/DadiMarket/dadi-utils) | Quality-of-life settings for FiveM servers: NPC and traffic density, idle camera, duplicate plates and more. GPL-3.0. |
+| Project | What it does | License |
+| --- | --- | --- |
+| [dadi-wardlock](https://github.com/DadiMarket/dadi-wardlock) | Keeps players from losing their saved clothes when clothing numbers change. Supports illenium-appearance. | GPL-3.0 |
+| [dadi_flip](https://github.com/DadiMarket/dadi_flip) | Flips overturned vehicles with ox_target, on any framework. | MIT |
+| [dadi-utils](https://github.com/DadiMarket/dadi-utils) | Server settings for NPC and traffic density, the idle camera, duplicate plates and more. | GPL-3.0 |
 
-Found a bug or have an idea? Open an issue in the project's repository. Pull requests are welcome.
+Issues and pull requests are open on each repository.
 
-## Get started
+## Support
 
-- 🛒 **Browse the store** at [dadimarket.com](https://dadimarket.com).
-- 📖 **Read the docs** at [docs.dadimarket.com](https://docs.dadimarket.com) for installation and configuration guides.
-- 💬 **Get support** on our [Discord server](https://discord.gg/mzRYAB6Z7X). Questions, custom work and bug reports all go there.
+Scripts are sold at [dadimarket.com](https://dadimarket.com), and each one has an installation and configuration guide at [docs.dadimarket.com](https://docs.dadimarket.com).
 
-<div align="center">
-
-<sub>Made in Mexico by the Dadi Market team.</sub>
-
-</div>
+For help with a purchase, custom work or a bug in a paid script, join our [Discord server](https://discord.gg/mzRYAB6Z7X). Bugs in the open source projects go to their issues.

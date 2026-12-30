@@ -33,6 +33,7 @@ Dadi Market is a development studio from Mexico. We build resources for FiveM ro
 | --- | --- |
 | [**dadi-wardlock**](https://github.com/DadiMarket/dadi-wardlock) | Keeps players from losing their saved clothes when clothing numbers change. Supports illenium-appearance. GPL-3.0. |
 | [**dadi_flip**](https://github.com/DadiMarket/dadi_flip) | Flip overturned vehicles with ox_target. Framework agnostic. MIT. |
+| [**dadi-utils**](https://github.com/DadiMarket/dadi-utils) | Quality-of-life settings for FiveM servers: NPC and traffic density, idle camera, duplicate plates and more. GPL-3.0. |
 
 Found a bug or have an idea? Open an issue in the project's repository. Pull requests are welcome.
 
